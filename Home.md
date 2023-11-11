@@ -1,0 +1,51 @@
+# Proyecto ABP - Pruebas E2E
+
+## Detalles de la Entrega
+
+### Enlace al Repositorio
+El enlace al repositorio público en GitHub se encuentra aquí: [TSDC-Issue-Tracker](https://github.com/pbuitragom/TSDC-Issue-Tracker).
+
+### Release
+El último release, conteniendo los códigos de prueba, se puede encontrar aquí: [Enlace al Release](URL_DEL_RELEASE).
+
+### README del Release
+El README [URL del README](URL_DEL_README)incluye:
+- Nombres y correos Uniandes de los estudiantes participantes.
+- Instrucciones paso a paso para la instalación y ejecución de pruebas con Kraken.
+- Instrucciones paso a paso para la instalación y ejecución de pruebas con la herramienta seleccionada.
+
+
+## Wiki del Repositorio
+
+### Listado de Funcionalidades de GHOST Bajo Prueba
+Se detallan las 5 funcionalidades principales bajo prueba en la Wiki del repo. Para más detalles, visite: [Funcionalidades en la Wiki](URL_DE_WIKI_FUNCIONALIDADES).
+
+### Escenarios de Pruebas
+Se describen los 20 escenarios de pruebas. 
+
+-**Pruebas Kraken**
+[Escenarios de Pruebas en la Wiki](URL_DE_WIKI_ESCENARIOS).
+
+-**Pruebas (Cypress/Puppeteer/Playwright)**
+[Escenarios de Pruebas en la Wiki](URL_DE_WIKI_ESCENARIOS).
+
+### Análisis de Pros y Contras de Herramientas
+En la Wiki del repo se analizan los pros y contras de las dos herramientas utilizadas. Para más detalles, visite:
+-**Kraken**
+[Análisis de Herramientas en la Wiki](URL_DE_WIKI_HERRAMIENTAS).
+
+-**(Cypress/Puppeteer/Playwright)**
+[Análisis de Herramientas en la Wiki](URL_DE_WIKI_HERRAMIENTAS).
+
+## Resumen de Actividades
+
+### **Pruebas con Kraken**
+- Código para ejecutar los 20 casos/escenarios con Kraken: [URL del código Kraken](URL_DEL_CODIGO_KRAKEN).
+- Instrucciones de ejecución en el README: [URL del README](URL_DEL_README).
+
+### **Pruebas con (Cypress/Puppeteer/Playwright)**
+- Código de los 20 casos/escenarios con la primera herramienta: [URL de código con primera herramienta](URL_DEL_CODIGO_HERRAMIENTA1).
+- Instrucciones de ejecución en el README: [URL del README](URL_DEL_README).
+
+
+## Notas Adicionales
