@@ -1,1 +1,5 @@
 Kraken es una herramienta muy versátil e intuitiva, inicialmente tuvimos problemas para definir la secuencialidad de la ejecución de los escenarios, así mismo obtener la información de los selectors requiere inversión de tiempo.  Sería interesante que la herramienta generara un video. 
+
+Vale la pena destacar que en el timebox definido para esta actividad no encontramos información muy amplia acerca de como ejecutar pruebas secuenciales, sin embargo lo anterior NO le resta el gran valor que genera esta herramienta para que analistas de QA, desarrolladores, incluso personal de negocio puedan definir pruebas de forma rápida y con alta generación de valor.
+
+Quiero destacar que es posible que el negocio, a partir de un user flow, puedan definir los features y los escenarios para que eventualmente un desarrollador o QA implementar los steps, esta características es de gran valor para el negocio  porque permite profundizar en el lenguaje ubícuo a la vez que acotar las expectativas del negocio. 
