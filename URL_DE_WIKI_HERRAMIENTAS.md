@@ -1,0 +1,1 @@
+Kraken es una herramienta muy versátil e intuitiva, inicialmente tuvimos problemas para definir la secuencialidad de la ejecución de los escenarios, así mismo obtener la información de los selectors requiere inversión de tiempo.  Sería interesante que la herramienta generara un video. 
