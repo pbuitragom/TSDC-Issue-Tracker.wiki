@@ -24,7 +24,7 @@ Se detallan las 5 funcionalidades principales bajo prueba en la Wiki del repo. P
 Se describen los 20 escenarios de pruebas. 
 
 -**Pruebas Kraken**
-[Escenarios de Pruebas en la Wiki](URL_DE_WIKI_ESCENARIOS).
+[Escenarios de Pruebas en la Wiki](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Escenarios-de-Prueba).
 
 -**Pruebas (Cypress/Puppeteer/Playwright)**
 [Escenarios de Pruebas en la Wiki](URL_DE_WIKI_ESCENARIOS).
