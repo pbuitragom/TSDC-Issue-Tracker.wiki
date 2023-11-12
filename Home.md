@@ -32,8 +32,6 @@ Se describen los 20 escenarios de pruebas.
 ### Análisis de Pros y Contras de Herramientas
 En la Wiki del repo se analizan los pros y contras de las dos herramientas utilizadas. Para más detalles, visite:
 
-Kraken es una herramienta muy versátil e intuitiva, inicialmente tuvimos problemas para definir la secuencialidad de la ejecución de los escenarios, así mismo obtener la información de los selectors requiere inversión de tiempo.  Sería interesante que la herramienta generara un video. 
-
 -**Kraken**
 [Análisis de Herramientas en la Wiki](URL_DE_WIKI_HERRAMIENTAS).
 
