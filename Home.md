@@ -41,7 +41,7 @@ En la Wiki del repo se analizan los pros y contras de las dos herramientas utili
 ## Resumen de Actividades
 
 ### **Pruebas con Kraken**
-- Código para ejecutar los 20 casos/escenarios con Kraken: [URL del código Kraken](URL_DEL_CODIGO_KRAKEN).
+- Código para ejecutar los 20 casos/escenarios con Kraken: [https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken](URL_DEL_CODIGO_KRAKEN).
 - Instrucciones de ejecución en el README: [URL del README](URL_DEL_README).
 
 ### **Pruebas con (Cypress/Puppeteer/Playwright)**
