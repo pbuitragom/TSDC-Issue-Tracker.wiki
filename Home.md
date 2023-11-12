@@ -33,7 +33,7 @@ Se describen los 20 escenarios de pruebas.
 En la Wiki del repo se analizan los pros y contras de las dos herramientas utilizadas. Para más detalles, visite:
 
 -**Kraken**
-[Análisis de Herramientas en la Wiki](URL_DE_WIKI_HERRAMIENTAS).
+[Análisis de Herramientas en la Wiki](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Pros-y-Contras-Kraken).
 
 -**(Cypress/Puppeteer/Playwright)**
 [Análisis de Herramientas en la Wiki](URL_DE_WIKI_HERRAMIENTAS).
