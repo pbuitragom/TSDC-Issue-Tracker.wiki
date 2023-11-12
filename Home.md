@@ -18,7 +18,7 @@ El README [URL del README](URL_DEL_README)incluye:
 ## Wiki del Repositorio
 
 ### Listado de Funcionalidades de GHOST Bajo Prueba
-Se detallan las 5 funcionalidades principales bajo prueba en la Wiki del repo. Para más detalles, visite: [Funcionalidades en la Wiki](URL_DE_WIKI_FUNCIONALIDADES).
+Se detallan las 5 funcionalidades principales bajo prueba en la Wiki del repo. Para más detalles, visite: [Funcionalidades Probadas en GHOST](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Funcionalidades-Probadas-en-GHOST).
 
 ### Escenarios de Pruebas
 Se describen los 20 escenarios de pruebas. 
@@ -26,7 +26,7 @@ Se describen los 20 escenarios de pruebas.
 -**Pruebas Kraken**
 [Escenarios de Pruebas en la Wiki](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Escenarios-de-Prueba).
 
--**Pruebas (Cypress/Puppeteer/Playwright)**
+-**Pruebas Cypress**
 [Escenarios de Pruebas en la Wiki](URL_DE_WIKI_ESCENARIOS).
 
 ### Análisis de Pros y Contras de Herramientas
