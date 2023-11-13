@@ -1,6 +1,6 @@
 # [Escenarios de Prueba Cypress](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress/cypress)
 
-A continuación se presentan los escenarios de prueba para las distintas funcionalidades en GHOST, realizados con la herramienta Cypress. Pueden encontrar los archivos específicos de cada escenario en la carpeta e2e del repositorio.
+A continuación se presentan los escenarios de prueba para las distintas funcionalidades en GHOST, realizados con la herramienta [Cypress](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress). Pueden encontrar los archivos específicos de cada escenario en la carpeta e2e del repositorio.
 
 ## Carpeta e2e
 Para acceder a la carpeta que contiene los escenarios end-to-end (e2e) con Cypress, visite el siguiente enlace: [Carpeta e2e - Cypress](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress/cypress/e2e)
