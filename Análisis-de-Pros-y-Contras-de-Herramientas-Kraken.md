@@ -42,23 +42,6 @@ Kraken es una herramienta de pruebas automatizadas que se ha utilizado en nuestr
 
 ## Videos de Pruebas Realizadas
 
-1. [Autenticación]()
-
-
-
-2. [Miembros]()
-
-
-
-3. [Páginas]()
-
-
-
-4. [Publicaciones]()
-
-
-
-5. [Etiquetas]()
-
+1. [Funcionalidades](https://uniandes-my.sharepoint.com/personal/p_buitragom_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fp%5Fbuitragom%5Funiandes%5Fedu%5Fco%2FDocuments%2FPruebasAutomatizadas%20%2D%20TrabajoEnGrupo%2FEntrega5%2FGrabacio%CC%81n%20de%20pantalla%202023%2D11%2D12%20a%20la%28s%29%2011%2E19%2E31%20a%2Em%2E%2Emov&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&ga=1)
 
 
