@@ -15,7 +15,7 @@ El [README](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/README.md
 - Instrucciones paso a paso para la instalación y ejecución de pruebas con Cypress. 
 
 
-## [Wiki del Repositorio] (https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki)
+## [Wiki del Repositorio](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki)
 
 ### Listado de Funcionalidades de GHOST Bajo Prueba
 Se detallan las 5 funcionalidades principales bajo prueba en la Wiki del repo. Para más detalles, visite: [Funcionalidades Probadas en GHOST](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Funcionalidades-Probadas-en-GHOST).
