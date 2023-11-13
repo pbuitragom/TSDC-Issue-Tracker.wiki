@@ -297,5 +297,5 @@ Los detalles completos de los casos de prueba para las funcionalidades de etique
 
 - Para pruebas ejecutadas con **Kraken**, por favor consulte la carpeta de características en [Escenarios Kraken](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken/features).
 
-- Para pruebas ejecutadas con **Cypress**, los escenarios y especificaciones están disponibles en [Escenarios Cypress](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress/cypress/e2e/Tags).
+- Para pruebas ejecutadas con **Cypress**, los escenarios y especificaciones están disponibles en [Escenarios Cypress](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress/cypress/e2e).
 
