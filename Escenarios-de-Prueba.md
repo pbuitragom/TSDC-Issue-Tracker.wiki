@@ -1,13 +1,29 @@
+# Escenarios de Pruebas con Kraken
+
+A continuación se listan los escenarios de pruebas realizados con la herramienta Kraken para la funcionalidad de creación de posts en GHOST:
+
+## Creación de Posts
+
 Feature: Funcionalidad de creación de Posts
 
-**Como** usuario **Quiero** crear un post **Para** compartirlo
+**Como** usuario **quiero** crear un post **para** compartirlo.
 
-Escenario Crear Post
-Dado que me autentico con el usuario administrador pmbtgun@gmail.com
-Cuando ingreso a la opción de Post, solicito crear un Post y configuro su título y contenido
-Entonces Ghost me indicará que ha creado el Post con el título configurado
+### Escenario: Crear Post
+**Dado** que me autentico con el usuario administrador `pmbtgun@gmail.com`
+**Cuando** ingreso a la opción de Post, solicito crear un Post y configuro su título y contenido
+**Entonces** Ghost me indicará que ha creado el Post con el título configurado
 
-Ver https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/kraken/features/1_create_post.feature
+Ver el detalle en [Crear un Post - Kraken](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/kraken/features/1_create_post.feature)
+
+- [Crear un Miembro](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/kraken/features/g_create_member.feature)
+- [Editar un Miembro](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/kraken/features/h_edit_member.feature)
+- [Miembro existente](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/kraken/features/i_alreadyexists_member.feature)
+- [Eliminar un Miembro](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/kraken/features/j_delete_member.feature)
+- [Crear una Página](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/kraken/features/d_create_page.feature)
+- [Actualizar una Página](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/kraken/features/e_update_page.feature)
+- [Eliminar una Página](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/kraken/features/f_delete_page.feature)
+- [Actualizar un Post](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/kraken/features/b_update_post.feature)
+- [Eliminación de un Post](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/kraken/features/c_delete_post.feature)
 
 
   
