@@ -45,3 +45,29 @@
 
 **Contras:**
 - Algunos desarrolladores pueden preferir herramientas externas para manejar fixtures y stubs en ciertos casos.
+
+
+## Pruebas realizadas 
+
+- Funcionalidad login
+
+https://www.youtube.com/watch?v=Z-NdfqEoYbM
+
+- Funcionalidad miembro
+
+https://www.youtube.com/watch?v=M_ouLIxWgTQ
+
+- Funcionalidad paginas
+
+https://www.youtube.com/watch?v=grfXjSdSojA
+
+- Funcionalidad Post
+
+https://www.youtube.com/watch?v=Yl1fd0WHMJ0
+
+- Funcionalidad Tags
+
+https://www.youtube.com/watch?v=vQUbf32g5k8
+
+
+
