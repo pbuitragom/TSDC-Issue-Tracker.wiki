@@ -38,6 +38,10 @@ En la Wiki del repo se analizan los pros y contras de las dos herramientas utili
 -**Cypress**
 [Análisis de Herramienta](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/An%C3%A1lisis-de-Pros-y-Contras-de-Herramientas-Cypress).
 
+
+## Issues Identificados
+[Issue](https://github.com/pbuitragom/TSDC-Issue-Tracker/issues/27).
+
 ## Resumen de Actividades
 
 ### **Pruebas con Kraken**
