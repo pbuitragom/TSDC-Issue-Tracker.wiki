@@ -24,19 +24,19 @@ Se detallan las 5 funcionalidades principales bajo prueba en la Wiki del repo. P
 Se describen los 20 escenarios de pruebas. 
 
 -**Pruebas Kraken**
-[Escenarios de Pruebas en la Wiki](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Escenarios-de-Prueba).
+[Escenarios de Pruebas](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Escenarios-de-Prueba).
 
 -**Pruebas Cypress**
-[Escenarios de Pruebas en la Wiki](URL_DE_WIKI_ESCENARIOS).
+[Escenarios de Pruebas](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Escenarios-de-Prueba-Cypress).
 
 ### Análisis de Pros y Contras de Herramientas
 En la Wiki del repo se analizan los pros y contras de las dos herramientas utilizadas. Para más detalles, visite:
 
 -**Kraken**
-[Análisis de Herramientas en la Wiki](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Pros-y-Contras-Kraken).
+[Análisis de Herramienta](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Pros-y-Contras-Kraken).
 
--**(Cypress/Puppeteer/Playwright)**
-[Análisis de Herramientas en la Wiki](URL_DE_WIKI_HERRAMIENTAS).
+-**Cypress**
+[Análisis de Herramienta](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/An%C3%A1lisis-de-Pros-y-Contras-de-Herramientas-Cypress).
 
 ## Resumen de Actividades
 
@@ -44,7 +44,7 @@ En la Wiki del repo se analizan los pros y contras de las dos herramientas utili
 - Código para ejecutar los 20 casos/escenarios con Kraken: [https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken](URL_DEL_CODIGO_KRAKEN).
 - Instrucciones de ejecución en el README: [URL del README](URL_DEL_README).
 
-### **Pruebas con (Cypress/Puppeteer/Playwright)**
+### **Pruebas con Cypress**
 - Código de los 20 casos/escenarios con la primera herramienta: [URL de código con primera herramienta](URL_DEL_CODIGO_HERRAMIENTA1).
 - Instrucciones de ejecución en el README: [URL del README](URL_DEL_README).
 
