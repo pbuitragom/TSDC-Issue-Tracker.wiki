@@ -49,23 +49,23 @@
 
 ## Pruebas realizadas 
 
-- Funcionalidad login
+1. [Autenticación](#1-autenticación-auth)
 
 https://www.youtube.com/watch?v=Z-NdfqEoYbM
 
-- Funcionalidad miembro
+2. [Miembros](#2-miembros-members)
 
 https://www.youtube.com/watch?v=M_ouLIxWgTQ
 
-- Funcionalidad paginas
+3. [Páginas](#3-páginas-pages)
 
 https://www.youtube.com/watch?v=grfXjSdSojA
 
-- Funcionalidad Post
+4. [Publicaciones](#4-publicaciones-post)
 
 https://www.youtube.com/watch?v=Yl1fd0WHMJ0
 
-- Funcionalidad Tags
+5. [Etiquetas](#5-etiquetas-tags)
 
 https://www.youtube.com/watch?v=vQUbf32g5k8
 
