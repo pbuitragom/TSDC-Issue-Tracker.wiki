@@ -6,7 +6,7 @@
 El enlace al repositorio público en GitHub se encuentra aquí: [TSDC-Issue-Tracker](https://github.com/pbuitragom/TSDC-Issue-Tracker).
 
 ### Release
-El último release, conteniene los códigos de prueba, se puede encontrar aquí: [Enlace al Release](URL_DEL_RELEASE).
+El último release, conteniene los códigos de prueba, se puede encontrar aquí: [Enlace al Release](https://github.com/pbuitragom/TSDC-Issue-Tracker/releases/tag/semana-5).
 
 ### README del Release
 El [README](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/README.md)incluye:
