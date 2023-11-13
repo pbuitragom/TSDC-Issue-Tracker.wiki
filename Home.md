@@ -9,19 +9,19 @@ El enlace al repositorio público en GitHub se encuentra aquí: [TSDC-Issue-Trac
 El último release, conteniendo los códigos de prueba, se puede encontrar aquí: [Enlace al Release](URL_DEL_RELEASE).
 
 ### README del Release
-El README [URL del README](URL_DEL_README)incluye:
+El [README](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/README.md)incluye:
 - Nombres y correos Uniandes de los estudiantes participantes.
 - Instrucciones paso a paso para la instalación y ejecución de pruebas con Kraken.
-- Instrucciones paso a paso para la instalación y ejecución de pruebas con la herramienta seleccionada.
+- Instrucciones paso a paso para la instalación y ejecución de pruebas con Cypress. 
 
 
-## Wiki del Repositorio
+## [Wiki del Repositorio] (https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki)
 
 ### Listado de Funcionalidades de GHOST Bajo Prueba
 Se detallan las 5 funcionalidades principales bajo prueba en la Wiki del repo. Para más detalles, visite: [Funcionalidades Probadas en GHOST](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Funcionalidades-Probadas-en-GHOST).
 
 ### Escenarios de Pruebas
-Se describen los 20 escenarios de pruebas. 
+Se describen los escenarios de pruebas. 
 
 -**Pruebas Kraken**
 [Escenarios de Pruebas](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Escenarios-de-Pruebas-con-Kraken).
@@ -45,11 +45,11 @@ En la Wiki del repo se analizan los pros y contras de las dos herramientas utili
 ## Resumen de Actividades
 
 ### **Pruebas con Kraken**
-- Código para ejecutar los 20 casos/escenarios con Kraken: [https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken](URL_DEL_CODIGO_KRAKEN).
-- Instrucciones de ejecución en el README: [URL del README](URL_DEL_README).
+- Código para ejecutar los escenarios con Kraken: [Kraken](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken).
+- Instrucciones de ejecución en el README: [README](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/kraken/README.md).
 
 ### **Pruebas con Cypress**
-- Código de los 20 casos/escenarios con la primera herramienta (CYPRESS): [URL de código con primera herramienta 5 Escenarios con los casos categorizados en carpetas](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress/cypress/e2e).
-- Instrucciones de ejecución en el README: [URL del README](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/cypress/README.md).
+- Código de los escenarios con Cypress: [Cypress](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress/cypress/e2e).
+- Instrucciones de ejecución en el README: [README](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/cypress/README.md).
 
 
