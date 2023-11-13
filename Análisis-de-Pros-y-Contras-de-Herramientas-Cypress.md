@@ -47,27 +47,27 @@
 - Algunos desarrolladores pueden preferir herramientas externas para manejar fixtures y stubs en ciertos casos.
 
 
-## Pruebas realizadas 
+## Videos de Pruebas realizadas 
 
-1. [Autenticación](#1-autenticación-auth)
+1. [Autenticación](https://www.youtube.com/watch?v=Z-NdfqEoYbM)
 
-https://www.youtube.com/watch?v=Z-NdfqEoYbM
 
-2. [Miembros](#2-miembros-members)
 
-https://www.youtube.com/watch?v=M_ouLIxWgTQ
+2. [Miembros](https://www.youtube.com/watch?v=M_ouLIxWgTQ)
 
-3. [Páginas](#3-páginas-pages)
 
-https://www.youtube.com/watch?v=grfXjSdSojA
 
-4. [Publicaciones](#4-publicaciones-post)
+3. [Páginas](https://www.youtube.com/watch?v=grfXjSdSojA)
 
-https://www.youtube.com/watch?v=Yl1fd0WHMJ0
 
-5. [Etiquetas](#5-etiquetas-tags)
 
-https://www.youtube.com/watch?v=vQUbf32g5k8
+4. [Publicaciones](https://www.youtube.com/watch?v=Yl1fd0WHMJ0)
+
+
+
+5. [Etiquetas](https://www.youtube.com/watch?v=vQUbf32g5k8)
+
+
 
 
 
