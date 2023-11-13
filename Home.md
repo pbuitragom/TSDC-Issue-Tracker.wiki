@@ -46,7 +46,7 @@ En la Wiki del repo se analizan los pros y contras de las dos herramientas utili
 
 ### **Pruebas con Kraken**
 - Código para ejecutar los escenarios con Kraken: [Kraken](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken).
-- Instrucciones de ejecución en el README: [README](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/kraken/README.md).
+- Instrucciones de ejecución en el README: [README]( https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/README.md).
 
 ### **Pruebas con Cypress**
 - Código de los escenarios con Cypress: [Cypress](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress/cypress/e2e).
