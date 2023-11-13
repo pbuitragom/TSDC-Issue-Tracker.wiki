@@ -49,7 +49,7 @@ En la Wiki del repo se analizan los pros y contras de las dos herramientas utili
 - Instrucciones de ejecución en el README: [URL del README](URL_DEL_README).
 
 ### **Pruebas con Cypress**
-- Código de los 20 casos/escenarios con la primera herramienta (CYPRESS): [URL de código con primera herramienta](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress).
+- Código de los 20 casos/escenarios con la primera herramienta (CYPRESS): [URL de código con primera herramienta 5 Escenarios con los casos categorizados en carpetas](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress/cypress/e2e).
 - Instrucciones de ejecución en el README: [URL del README](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/cypress/README.md).
 
 
