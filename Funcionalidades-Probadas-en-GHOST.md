@@ -295,7 +295,7 @@ La administración de etiquetas en GHOST facilita la organización del contenido
 ### Observación
 Los detalles completos de los casos de prueba para las funcionalidades de etiquetas se pueden encontrar en las carpetas de pruebas correspondientes para cada herramienta de testing:
 
-- Para pruebas ejecutadas con **Kraken**, por favor consulte la carpeta de características en [Escenarios Kraken](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken/features).
+- Para pruebas ejecutadas con **Kraken**, los escenarios y especificaciones o detalles están disponibles en [Escenarios Kraken](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken/features).
 
-- Para pruebas ejecutadas con **Cypress**, los escenarios y especificaciones están disponibles en [Escenarios Cypress](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress/cypress/e2e).
+- Para pruebas ejecutadas con **Cypress**, los escenarios y especificaciones o detalles están disponibles en [Escenarios Cypress](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress/cypress/e2e).
 
