@@ -1,4 +1,5 @@
 # [Escenarios de Prueba Cypress](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress/cypress)
+[Enlace a release](https://github.com/pbuitragom/TSDC-Issue-Tracker/releases/tag/semana-5)
 
 A continuación se presentan los escenarios de prueba para las distintas funcionalidades en GHOST, realizados con la herramienta [Cypress](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress). Pueden encontrar los archivos específicos de cada escenario en la carpeta e2e del repositorio.
 
