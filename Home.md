@@ -49,27 +49,3 @@ En la Wiki del repo se analizan los pros y contras de las dos herramientas utili
 - Instrucciones de ejecución en el README: [URL del README](URL_DEL_README).
 
 
-## Pruebas realizadas 
-
-- Funcionalidad login
-
-https://www.youtube.com/watch?v=Z-NdfqEoYbM
-
-- Funcionalidad miembro
-
-https://www.youtube.com/watch?v=M_ouLIxWgTQ
-
-- Funcionalidad paginas
-
-https://www.youtube.com/watch?v=grfXjSdSojA
-
-- Funcionalidad Post
-
-https://www.youtube.com/watch?v=Yl1fd0WHMJ0
-
-- Funcionalidad Tags
-
-https://www.youtube.com/watch?v=vQUbf32g5k8
-
-
-
