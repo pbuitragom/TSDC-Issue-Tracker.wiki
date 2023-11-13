@@ -1,4 +1,5 @@
 # [Escenarios de Pruebas con Kraken](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken)
+[Enlace a release](https://github.com/pbuitragom/TSDC-Issue-Tracker/releases/tag/semana-5)
 
 A continuación se menciona un ejemplo de los escenarios de pruebas realizados con la herramienta Kraken para la funcionalidad de creación de posts en GHOST:
 
