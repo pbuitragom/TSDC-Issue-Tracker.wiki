@@ -45,5 +45,9 @@ La herramienta puede ser excesivamente sensible a cambios menores en las imágen
 ### Limitaciones en la Comparación Compleja
 Resemble.js puede no ser tan efectivo para comparar imágenes con cambios dinámicos o complejos, como animaciones o efectos interactivos.
 
-## Conclusión
+
 Resemble.js es una herramienta poderosa y eficiente para pruebas de regresión visual, ofreciendo automatización y análisis precisos. Sin embargo, su eficacia puede verse afectada por la calidad de las imágenes y puede requerir ajustes para manejar casos complejos o dinámicos.
+
+### Videos Explicativos de Herramienta
+Herramienta Resemble js
+Ejecución y Reporte de Resultados 
