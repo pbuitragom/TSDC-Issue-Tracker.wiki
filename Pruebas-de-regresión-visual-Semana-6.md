@@ -1,0 +1,1 @@
+Pruebas de regresión visual Semana 6
