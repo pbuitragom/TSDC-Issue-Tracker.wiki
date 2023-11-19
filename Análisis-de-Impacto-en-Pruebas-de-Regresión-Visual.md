@@ -34,7 +34,9 @@ Los hallazgos incluyen discrepancias en la interfaz de usuario que impactan dire
 * Análisis de configuración en Kraken
 * Análisis de configuración en Cypress
 * Análisis de configuración en Backstop
-* Análisis de configuración en Resemble
+* Análisis de configuración en Resemble 
+El uso de Resemble.js para evaluar las diferencias entre las versiones Ghost 5.72.2 y 4.44 ha aportado claridad en la gestión de cambios visuales. La herramienta ha demostrado ser fundamental para cuantificar y visualizar las discrepancias, permitiendo al equipo centrarse en ajustes específicos que afectan la experiencia del usuario. Gracias a Resemble.js, pudimos corroborar que la versión 5.72.2 introdujo variaciones visuales no presentes en la 4.44, lo que nos llevó a una acción correctiva más informada y eficaz. Este análisis ha sido crucial para mantener una alta coherencia visual y funcional entre actualizaciones sucesivas de Ghost, asegurando una transición suave para los usuarios y manteniendo la integridad del diseño a lo largo del tiempo.
+
 
 
 
