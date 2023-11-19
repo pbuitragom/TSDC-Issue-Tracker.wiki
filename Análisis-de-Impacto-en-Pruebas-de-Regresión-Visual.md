@@ -1,0 +1,36 @@
+# Análisis de Impacto en Pruebas de Regresión Visual con Ghost
+
+Los resultados y aprendizajes obtenidos de las pruebas de regresión visual entre las versiones de Ghost v5.72.2 y v4.44, fue un gran desafío,  la adaptación de scripts para la toma de capturas de pantalla y la selección meticulosa de escenarios y selectores de elementos, mejoro nuestra comprensión del impacto que las actualizaciones que tienen las aplicaciones y destacó la importancia de una planificación detallada en el proceso de prueba.
+
+## Metodología
+
+Adoptamos un enfoque sistemático para este desafío:
+
+- **Contexto**: Realizamos una comparativa entre la versión más reciente v5.72.2 y la versión anterior v4.44.
+- **Automatización**: Utilizamos herramientas de automatización como Cypress y Kraken para obtener capturas de pantalla de ambas versiones.
+- **Selección de Escenarios**: Identificamos escenarios de las funcionalidades cruciales para llevar a cabo las pruebas de regresión visual, implementando Resemble.js y BackstopJS para analizar las diferencias visuales.
+
+Los criterios para evaluar el éxito o el fracaso de las pruebas incluyeron:
+
+- **Escenarios Exitosos**: Aquellos que no presentaron diferencias visuales significativas.
+- **Escenarios Fallidos**: Aquellos con discrepancias visuales significativas que pueden afectar la interacción del usuario.
+
+## Resultados en Ghost v5.72.2
+
+Identificamos varios retos visuales en la versión más reciente:
+
+- Textos y botones aparecen duplicados o con efectos de sombra.
+- Elementos de la interfaz de usuario se solapan o muestran una mala alineación.
+- Se observan cambios no documentados en la paleta de colores y estilos de fuente.
+
+## Resultados en Ghost v4.44
+
+La versión anterior mantuvo su estabilidad, funcionando adecuadamente en la mayoría de los escenarios. Esto indica que los problemas detectados son específicos de la versión más reciente.
+
+## Análisis general de la semana y de la utilización de las herramientas 
+
+Los hallazgos incluyen discrepancias en la interfaz de usuario que impactan directamente en las funcionalidades de miembros, etiquetas, páginas, publicaciones e inicio de sesión, aunque en esta ultima fueron menos significativas. Cada diferencia detectada se ha documentado con capturas de pantalla y métricas de comparación que se pueden observar en los reportes html de las herramientas utilizadas.
+
+
+
+
