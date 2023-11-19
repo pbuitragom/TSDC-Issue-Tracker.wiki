@@ -1,6 +1,6 @@
 # Proyecto ABP - Pruebas E2E
 
-## Detalles de la Entrega
+## Semana 5 Proyecto ABP - Pruebas E2E 
 
 ### Enlace al Repositorio
 El enlace al repositorio público en GitHub se encuentra aquí: [TSDC-Issue-Tracker](https://github.com/pbuitragom/TSDC-Issue-Tracker).
@@ -53,4 +53,50 @@ En la Wiki del repo se analizan los pros y contras de las dos herramientas utili
 - Código de los escenarios con Cypress: [Cypress](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress/cypress/e2e).
 - Instrucciones de ejecución en el README: [README](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/cypress/README.md).
 - [Ejemplo de pruebas](https://www.youtube.com/watch?v=Z-NdfqEoYbM)
+
+
+## Semana 6 - Proyecto de Pruebas Automatizadas en GHOST con Kraken y Cypress modificados para tomar screenshots, resemble y backstop
+
+Esta semana nos enfocamos en las pruebas de regresión visual comparando las versiones 5.72.2 y 4.44 de GHOST. El objetivo es analizar visualmente ambas versiones y generar un informe detallado de los hallazgos.
+
+Para más detalles, consulta el [README del proyecto](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/README.md) y
+[Wiki del Repositorio Semana 6](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Semana-6-%E2%80%90-Proyecto-de-Pruebas-Automatizadas-en-GHOST-con-Kraken-y-Cypress-modificados-para-tomar-screenshots,-resemble-y-backstop)
+
+Se realiza la instalación de Ghost como se indica en la guía: Guía de Instalación de Ghost
+
+Se utilizan dos versiones de ghots Ghost v5.72.2  y Ghost 4.44
+
+A continuación y video ejemplo con la explicación de las configuraciones para [kraken](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/EbyUksKM_e9DtZHDtbCckUABJOLopTZDSI5bZG5P1bsIfA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=ggIbsm)
+
+
+## Actividades Realizadas
+
+1. **Modificación de scripts para la captura de pantallas:**
+* [Kraken](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken)
+   - [Código de Escenarios](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken/features)
+
+2. **Ejecución e implementación de pruebas en la nueva versión de Ghost:**
+* [Kraken-2](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken-2)
+   - [Código de Escenarios](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken-2/features)
+
+3. **Pruebas VRT utilizando ResembleJS y BackstopJS:**
+* [Resemble](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/resemble)
+   - [Archivo de ejecución](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/resemble/index.js)
+   - [Resultados de Pruebas](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/resemble/results/prueba)
+   - [Compare](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/resemble/results/prueba/compare-escenario1_step_7.png)
+   - [Informe HTML](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/resemble/results/prueba/report.html)
+
+4. **Análisis ResembleJS y BackstopJS:**
+
+* [Análisis de Pros y Contras de ResembleJS](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Analisis-de--Pros-y-Contras-de-Herramienta-Resemble-Js)
+
+##  Videos Explicativos
+
+* [Introducción a Resemble](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/EXcnu4wLTgROmponXoCe3aAB46111_vN5HGePolwxKwLfQ?e=Z0OlK1)
+* [Ejecución y Generación de Reportes Resemble](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/EZf0JKl1d29NhJeouOYBrD8BupGmLeeJa-R2SGSFYDVmgQ?e=VLiGES)
+
+## Registro de Incidencias
+
+- [Issues del Proyecto](https://github.com/pbuitragom/TSDC-Issue-Tracker/issues)
+
 
