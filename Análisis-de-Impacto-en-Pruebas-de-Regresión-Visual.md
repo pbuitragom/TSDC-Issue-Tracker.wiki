@@ -31,8 +31,11 @@ La versión anterior mantuvo su estabilidad, funcionando adecuadamente en la may
 
 Los hallazgos incluyen discrepancias en la interfaz de usuario que impactan directamente en las funcionalidades de miembros, etiquetas, páginas, publicaciones e inicio de sesión, aunque en esta ultima fueron menos significativas. Cada diferencia detectada se ha documentado con capturas de pantalla y métricas de comparación que se pueden observar en los reportes html de las herramientas utilizadas.
 
-Análisis de configuración en Kraken
-Análisis de configuración en Cypress
+* Análisis de configuración en Kraken
+* Análisis de configuración en Cypress
+* Análisis de configuración en Backstop
+* Análisis de configuración en Resemble
+
 
 
 
