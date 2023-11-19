@@ -49,5 +49,5 @@ Resemble.js puede no ser tan efectivo para comparar imágenes con cambios dinám
 Resemble.js es una herramienta poderosa y eficiente para pruebas de regresión visual, ofreciendo automatización y análisis precisos. Sin embargo, su eficacia puede verse afectada por la calidad de las imágenes y puede requerir ajustes para manejar casos complejos o dinámicos.
 
 ### Videos Explicativos de Herramienta
-Herramienta Resemble js
-Ejecución y Reporte de Resultados 
+[Herramienta Resemble js] (https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/EXcnu4wLTgROmponXoCe3aAB46111_vN5HGePolwxKwLfQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=IlgJN7 )
+[Ejecución y Reporte de Resultados] (https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/EZf0JKl1d29NhJeouOYBrD8BupGmLeeJa-R2SGSFYDVmgQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19&e=r3gWfX)
