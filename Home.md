@@ -55,7 +55,7 @@ En la Wiki del repo se analizan los pros y contras de las dos herramientas utili
 - [Ejemplo de pruebas](https://www.youtube.com/watch?v=Z-NdfqEoYbM)
 
 
-## Semana 6 - Proyecto de Pruebas Automatizadas en GHOST con Kraken y Cypress modificados para tomar screenshots, resemble y backstop
+# [Semana 6 - Proyecto de Pruebas Automatizadas en GHOST con Kraken y Cypress modificados para tomar screenshots, resemble y backstop](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Semana-6-%E2%80%90-Proyecto-de-Pruebas-Automatizadas-en-GHOST-con-Kraken-y-Cypress-modificados-para-tomar-screenshots,-resemble-y-backstop)
 
 Esta semana nos enfocamos en las pruebas de regresión visual comparando las versiones 5.72.2 y 4.44 de GHOST. El objetivo es analizar visualmente ambas versiones y generar un informe detallado de los hallazgos.
 
