@@ -1,5 +1,18 @@
 # Análisis de Resemble.js: Herramienta de Comparación Visual/Pruebas VRT
 
+## Funcionalidades Probadas de Resemble.js
+
+- **Detección de Diferencias Visuales**: Resemble.js compara eficazmente imágenes para detectar diferencias visuales, lo cual es fundamental en pruebas de regresión.
+
+- **Análisis de Porcentaje de Discrepancia**: Proporciona un porcentaje detallado de discrepancias visuales entre las imágenes comparadas.
+
+- **Detección de Diferencias Dimensionales**: Capacidad para identificar diferencias en las dimensiones de las imágenes comparadas.
+
+- **Visualización de Áreas de Diferencia**: Resalta las áreas de diferencia en las imágenes para una fácil identificación de cambios.
+
+- **Tiempo de Procesamiento**: Mide y reporta el tiempo tomado para analizar las diferencias entre imágenes.
+
+
 
 ## Pros de Resemble.js
 
