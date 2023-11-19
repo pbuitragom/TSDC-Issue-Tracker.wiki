@@ -66,8 +66,6 @@ Se realiza la instalación de Ghost como se indica en la guía: Guía de Instala
 
 Se utilizan dos versiones de ghots Ghost v5.72.2  y Ghost 4.44
 
-A continuación y video ejemplo con la explicación de las configuraciones para [kraken](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/EbyUksKM_e9DtZHDtbCckUABJOLopTZDSI5bZG5P1bsIfA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=ggIbsm)
-
 
 ## Actividades Realizadas
 
@@ -78,6 +76,8 @@ A continuación y video ejemplo con la explicación de las configuraciones para 
 2. **Ejecución e implementación de pruebas en la nueva versión de Ghost:**
 * [Kraken-2](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken-2)
    - [Código de Escenarios](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken-2/features)
+
+A continuación y video ejemplo con la explicación de las configuraciones para [kraken](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/EbyUksKM_e9DtZHDtbCckUABJOLopTZDSI5bZG5P1bsIfA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=ggIbsm)
 
 3. **Pruebas VRT utilizando ResembleJS y BackstopJS:**
 * [Resemble](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/resemble)
