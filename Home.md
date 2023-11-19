@@ -1,4 +1,4 @@
-# Proyecto ABP - Pruebas E2E
+# Proyecto ABP - GHOST
 
 ## Semana 5 Proyecto ABP - Pruebas E2E 
 
