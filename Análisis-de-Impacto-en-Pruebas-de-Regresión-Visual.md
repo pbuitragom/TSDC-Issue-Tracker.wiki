@@ -31,11 +31,17 @@ La versión anterior mantuvo su estabilidad, funcionando adecuadamente en la may
 
 Los hallazgos incluyen discrepancias en la interfaz de usuario que impactan directamente en las funcionalidades de miembros, etiquetas, páginas, publicaciones e inicio de sesión, aunque en esta ultima fueron menos significativas. Cada diferencia detectada se ha documentado con capturas de pantalla y métricas de comparación que se pueden observar en los reportes html de las herramientas utilizadas.
 
-* Análisis de configuración en Kraken
-* Análisis de configuración en Cypress
-* Análisis de configuración en Backstop
-* Análisis de configuración en Resemble 
-El uso de Resemble.js para evaluar las diferencias entre las versiones Ghost 5.72.2 y 4.44 ha aportado claridad en la gestión de cambios visuales. La herramienta ha demostrado ser fundamental para cuantificar y visualizar las discrepancias, permitiendo al equipo centrarse en ajustes específicos que afectan la experiencia del usuario. Gracias a Resemble.js, pudimos corroborar que la versión 5.72.2 introdujo variaciones visuales no presentes en la 4.44, lo que nos llevó a una acción correctiva más informada y eficaz. Este análisis ha sido crucial para mantener una alta coherencia visual y funcional entre actualizaciones sucesivas de Ghost, asegurando una transición suave para los usuarios y manteniendo la integridad del diseño a lo largo del tiempo.
+#### Análisis de configuración en Kraken:
+* La integración de Kraken ha jugado un papel esencial en la automatización de pruebas para Ghost. Su configuración nos permitió simular interacciones de usuario con alta fidelidad en ambas versiones de la plataforma. Con Kraken, pudimos asegurar que la lógica de navegación y las funcionalidades clave se mantuvieran intactas tras la actualización de la versión 5.72.2. Detectamos algunos flujos de trabajo críticos que requerían atención debido a cambios en la interfaz, lo cual fue invaluable para priorizar correcciones antes del lanzamiento.
+
+#### Análisis de configuración en Cypress: 
+* Cypress, por su parte, facilitó la implementación de pruebas end-to-end más robustas. La claridad en los resultados de las pruebas nos ayudó a comprender el impacto del comportamiento del usuario final entre las versiones 5.72.2 y 4.44. La configuración de Cypress permitió un monitoreo detallado de las acciones en la aplicación y proporcionó una retroalimentación inmediata sobre los cambios que podrían perjudicar la experiencia del usuario, mejorando así nuestra respuesta a los problemas de usabilidad.
+
+#### Análisis de configuración en Backstop: 
+* BackstopJS ofreció una perspectiva única en la comparación visual al permitirnos capturar y comparar visualmente las interfaces de usuario de manera automática. La configuración de BackstopJS fue crucial para establecer puntos de referencia visuales de la versión 4.44 y compararlos con la versión 5.72.2. Identificamos rápidamente desviaciones en el diseño que no eran evidentes a simple vista. El uso de esta herramienta aceleró nuestra capacidad para validar el diseño y asegurarnos de que las actualizaciones visuales se alinearan con nuestras expectativas.
+
+#### Análisis de configuración en Resemble 
+* El uso de Resemble.js para evaluar las diferencias entre las versiones Ghost 5.72.2 y 4.44 ha aportado claridad en la gestión de cambios visuales. La herramienta ha demostrado ser fundamental para cuantificar y visualizar las discrepancias, permitiendo al equipo centrarse en ajustes específicos que afectan la experiencia del usuario. Gracias a Resemble.js, pudimos corroborar que la versión 5.72.2 introdujo variaciones visuales no presentes en la 4.44, lo que nos llevó a una acción correctiva más informada y eficaz. Este análisis ha sido crucial para mantener una alta coherencia visual y funcional entre actualizaciones sucesivas de Ghost, asegurando una transición suave para los usuarios y manteniendo la integridad del diseño a lo largo del tiempo. Para un análisis detallado consultar [aquí](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Analisis-de--Pros-y-Contras-de-Herramienta-Resemble-Js)
 
 
 
