@@ -22,7 +22,6 @@ Para más detalles, consulta el [README del proyecto](https://github.com/pbuitra
 * [Kraken video](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/EbyUksKM_e9DtZHDtbCckUABJOLopTZDSI5bZG5P1bsIfA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=ggIbsm) 
 * [Cypress Video](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/Ed2ITDbbUA1KiL-dh29y60ABdprZo88WmNS6C7Inl6Ae6A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=FvL7xm)
 
-* [Análisis de Impacto](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/An%C3%A1lisis-de-Impacto-en-Pruebas-de-Regresi%C3%B3n-Visual)
 
 3. **Pruebas VRT utilizando ResembleJS y BackstopJS:**
 * [Resemble](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/resemble)
@@ -37,8 +36,8 @@ Para más detalles, consulta el [README del proyecto](https://github.com/pbuitra
 
 
 
-4. **Análisis ResembleJS y BackstopJS:**
-
+4. **Análisis ResembleJS y BackstopJS con Kraken y Cypress:**
+* [Análisis de Impacto](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/An%C3%A1lisis-de-Impacto-en-Pruebas-de-Regresi%C3%B3n-Visual)
 * [Análisis de Pros y Contras de ResembleJS](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Analisis-de--Pros-y-Contras-de-Herramienta-Resemble-Js)
 * [Análisis de Pros y Contras de Backstop](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/An%C3%A1lisis-de-BackstopJS:-Herramienta-de-Comparaci%C3%B3n-Visual-Pruebas-VRT)
 
