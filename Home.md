@@ -87,6 +87,8 @@ Se utilizan dos versiones de ghots Ghost v5.72.2  y Ghost 4.44
    - [Resultados de Pruebas](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/resemble/results/prueba)
    - [Compare](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/resemble/results/prueba/compare-escenario1_step_7.png)
    - [Informe HTML](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/resemble/results/prueba/report.html)
+* [backstop](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/backstop)
+
 
 4. **Análisis ResembleJS y BackstopJS:**
 
