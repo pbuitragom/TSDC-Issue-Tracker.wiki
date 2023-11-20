@@ -1,6 +1,6 @@
 # Semana 6: Pruebas de Regresión Visual en GHOST
 
-Esta semana nos enfocamos en las pruebas de regresión visual comparando las versiones 5.72.2 y 4.44 de GHOST. El objetivo es analizar visualmente ambas versiones y generar un informe detallado de los hallazgos.
+Esta semana nos enfocamos en las pruebas de regresión visual comparando las versiones 5.72.2 y 4.44 de GHOST. El objetivo es analizar visualmente ambas versiones y generar un informe detallado de los hallazgos. Se decide utilizar las mismas funcionalidades, con enfoque en los pasos estratégicos de los mismos escenarios para la screenshots para las pruebas. Ver aquí las [funcionalidades](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Funcionalidades-Probadas-en-GHOST)
 
 Para más detalles, consulta el [README del proyecto](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/README.md).
 
