@@ -72,10 +72,15 @@ Se utilizan dos versiones de ghots Ghost v5.72.2  y Ghost 4.44
 1. **Modificación de scripts para la captura de pantallas:**
 * [Kraken](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken)
    - [Código de Escenarios](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken/features)
+* [Cypress](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken)
+   - [Código de Escenarios](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress/cypress/e2e)
+
 
 2. **Ejecución e implementación de pruebas en la nueva versión de Ghost:**
 * [Kraken-2](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken-2)
    - [Código de Escenarios](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken-2/features)
+* [Cypress 4.44](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress-ghost-4.44)
+   - [Código de Escenarios](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress-ghost-4.44/cypress/e2e)
 
 * A continuación y [video](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/EbyUksKM_e9DtZHDtbCckUABJOLopTZDSI5bZG5P1bsIfA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=ggIbsm) ejemplo con la explicación de las configuraciones para [kraken](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/EbyUksKM_e9DtZHDtbCckUABJOLopTZDSI5bZG5P1bsIfA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=ggIbsm)
 
@@ -97,12 +102,15 @@ Se utilizan dos versiones de ghots Ghost v5.72.2  y Ghost 4.44
 4. **Análisis ResembleJS y BackstopJS:**
 
 * [Análisis de Pros y Contras de ResembleJS](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Analisis-de--Pros-y-Contras-de-Herramienta-Resemble-Js)
+* [Análisis de Pros y Contras de Backstop](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/An%C3%A1lisis-de-BackstopJS:-Herramienta-de-Comparaci%C3%B3n-Visual-Pruebas-VRT)
 
 
 ##  Videos Explicativos
 * [Configuraciones para kraken](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/EbyUksKM_e9DtZHDtbCckUABJOLopTZDSI5bZG5P1bsIfA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=ggIbsm)
 * [Introducción a Resemble](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/EXcnu4wLTgROmponXoCe3aAB46111_vN5HGePolwxKwLfQ?e=Z0OlK1)
 * [Ejecución y Generación de Reportes Resemble](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/EZf0JKl1d29NhJeouOYBrD8BupGmLeeJa-R2SGSFYDVmgQ?e=VLiGES)
+* [Creación de referencias BackStop ](https://app.usebubbles.com/4EbGReqJj6Q3FJcTt1Q9jS/untitled?threadId=8Yq8cCK9MU1L3B7QtchgVx)
+* [Creación Diferencias Backstop](https://app.usebubbles.com/fUPXpQEhnoW6tatuGdemvv/untitled)
 
 ## Registro de Incidencias
 
