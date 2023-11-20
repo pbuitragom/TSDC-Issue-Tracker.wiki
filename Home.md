@@ -79,6 +79,8 @@ Se utilizan dos versiones de ghots Ghost v5.72.2  y Ghost 4.44
 
 * A continuación y [video](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/EbyUksKM_e9DtZHDtbCckUABJOLopTZDSI5bZG5P1bsIfA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=ggIbsm) ejemplo con la explicación de las configuraciones para [kraken](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/EbyUksKM_e9DtZHDtbCckUABJOLopTZDSI5bZG5P1bsIfA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=ggIbsm)
 
+* [Análisis de Impacto](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/An%C3%A1lisis-de-Impacto-en-Pruebas-de-Regresi%C3%B3n-Visual)
+
 3. **Pruebas VRT utilizando ResembleJS y BackstopJS:**
 * [Resemble](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/resemble)
    - [Archivo de ejecución](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/resemble/index.js)
@@ -87,7 +89,7 @@ Se utilizan dos versiones de ghots Ghost v5.72.2  y Ghost 4.44
    - [Informe HTML](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/resemble/results/prueba/report.html)
 
 4. **Análisis ResembleJS y BackstopJS:**
-* [Análisis de Impacto](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/An%C3%A1lisis-de-Impacto-en-Pruebas-de-Regresi%C3%B3n-Visual)
+
 * [Análisis de Pros y Contras de ResembleJS](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Analisis-de--Pros-y-Contras-de-Herramienta-Resemble-Js)
 
 
