@@ -7,7 +7,7 @@ Durante la semana nuestro equipo se centró en la implementación de pruebas aut
 
 Semana 7 - Proyecto de Pruebas Automatizadas en GHOST con Kraken y Cypress modificados para utilizar data pools apriori, automatizados y dinámicos
 
-## Índice
+## [Índice](#Índice)
 - [Estrategias de Generación de Datos](#estrategias-de-generación-de-datos)
   - [Pool de Datos A-Priori](#pool-de-datos-a-priori)
   - [Pool de Datos (Pseudo) Aleatorio o Dinámico](#pool-de-datos-pseudo-aleatorio-o-dinámico)
