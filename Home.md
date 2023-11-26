@@ -118,4 +118,40 @@ Se utilizan dos versiones de ghots Ghost v5.72.2  y Ghost 4.44
 
 - [Issues del Proyecto](https://github.com/pbuitragom/TSDC-Issue-Tracker/issues)
 
+------------------
+# [Semana 7 - Proyecto de Pruebas Automatizadas en GHOST con Kraken y Cypress modificados para utilizar data pools apriori, y Puppeteer automatizados  dinámicos y aleatorios](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Estrategias-de-Generaci%C3%B3n-de-Datos-en-Pruebas-Automatizadas)
 
+Durante la semana nuestro equipo se centró en la implementación de pruebas automatizadas con integración y adopción de estrategias para la generación de datos.
+
+### [README Semana 7](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/README.md)
+
+### [Estrategias de Datos](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Estrategias-de-Generaci%C3%B3n-de-Datos-en-Pruebas-Automatizadas)
+
+### - [Listado Escenarios](https://uniandes-my.sharepoint.com/:x:/g/personal/p_buitragom_uniandes_edu_co/ETOxuBgdZuVJq8v1D5EW0gQBbxNuO-iJKiDRC1LRxTCJ3g?e=uMdnh7)
+
+### - [Codigo Escenarios](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main)
+
+- [Código Escenarios Kraken](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken/features)
+- [Código Escenarios Cypress](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress)
+- [Código Escenarios Puppeteer](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/puppeteer)
+
+### - [Videos](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Estrategias-de-Generaci%C3%B3n-de-Datos-en-Pruebas-Automatizadas)
+
+#### Kraken
+
+- [ Video Contexto General Kraken](https://uniandes-my.sharepoint.com/personal/p_buitragom_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fp%5Fbuitragom%5Funiandes%5Fedu%5Fco%2FDocuments%2FPruebasAutomatizadas%20%2D%20TrabajoEnGrupo%2FEntrega7%2FContextoGeneral%2Emov&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview)
+
+- [Video Escenarios de Pruebas Ejecución Kraken](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/EbXupyxiasVMkfsftprYQ7gBkHFpZCSeMPfqFMqzmAriew?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=ZHvIq3)
+
+#### Cypress
+
+- [Cypress](#)
+
+
+#### Puppeteer
+
+- [Video Pruebas Puppeteer](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/EZEu6t5RjvBFnNkPUpzucSMBKzd120RfQR0u1C4P5CjsuA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=fKhZgO)
+
+
+### Reporte de Incidencias
+- [TSDC-Issue-Tracker](https://github.com/pbuitragom/TSDC-Issue-Tracker/issues)
