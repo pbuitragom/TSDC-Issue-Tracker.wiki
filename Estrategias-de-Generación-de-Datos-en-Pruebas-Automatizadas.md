@@ -23,7 +23,7 @@ Semana 7 - Proyecto de Pruebas Automatizadas en GHOST con Kraken y Cypress modif
 
 
 
-## Estrategias de Generación de Datos
+## Estrategias de Generación de Datos 
 
 ### Pool de Datos A-Priori
 Un conjunto predefinido y específicamente diseñado de datos de prueba usados para validar casos de prueba conocidos.
@@ -89,6 +89,7 @@ Datos generados completamente al azar, sin seguir patrones preestablecidos.
 - **Desafío en la Relevancia de los Datos**: Lograr que los datos aleatorios sean relevantes y representativos de escenarios reales puede ser un desafío significativo, requiriendo un equilibrio entre aleatoriedad y aplicabilidad práctica.
 - **Equilibrio entre Aleatoriedad y Aplicabilidad**: Encontrar el balance adecuado para que los datos sean útiles en la prueba de funcionalidades específicas requiere un conocimiento profundo de la aplicación y las herramientas de generación de datos
 
+[Volver Índice](#Índice)
 
 ## Integración en Escenarios de Pruebas
 
@@ -134,6 +135,7 @@ Puppeteer, con su capacidad para controlar navegadores headless, desempeñó un 
 
 Cada una de estas herramientas aportó capacidades únicas a nuestro proceso de pruebas, permitiéndonos cubrir una amplia gama de escenarios y asegurando que nuestra aplicación se comportara de manera consistente y confiable en diferentes entornos y condiciones de datos.
 
+[Volver Índice](#Índice)
 
 ## Mejores Prácticas
 - Se efectuó una planificación y un análisis de los requisitos para las pruebas, lo cual fue clave en la toma de decisiones estratégicas respecto a las herramientas empleadas. Este análisis incluyó la identificación de las variantes más adecuadas en los escenarios de prueba y la evaluación de la aplicabilidad de las herramientas en diferentes escenarios. Para ciertas herramientas, fue posible configurar el mismo escenario para las tres estrategias de datos. En otros casos, se optó por dividir los escenarios en archivos separados y modificar los nombres de ciertos features o escenarios para adaptarse a las especificidades de cada herramienta. Estas modificaciones resultaron esenciales, ya que en diversas ejecuciones se reveló la importancia de tener features o escenarios exclusivos, o se observaron características particulares que favorecían el uso de estrategias de datos específicas. Estos ajustes condujeron a un trabajo adicional significativo, garantizando así la precisión y la adecuación en la configuración de las pruebas.
@@ -168,6 +170,7 @@ En esta sección, proporcionamos una colección de videos tutoriales y demostrac
 - [Pruebas con Puppeteer](#)
 
 
+[Volver Índice](#Índice)
 
 ## Recursos Adicionales de consulta
 
@@ -202,3 +205,5 @@ Estos recursos nos proporcionan una base sólida para entender cómo estas herra
 
 ## Registros de incidentes 
 - [TSDC-Issue-Tracker](https://github.com/pbuitragom/TSDC-Issue-Tracker/issues)
+
+[Volver Índice](#Índice)
