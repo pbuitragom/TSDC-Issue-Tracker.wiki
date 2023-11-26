@@ -2,6 +2,11 @@
 
 Durante la semana nuestro equipo se centró en la implementación de pruebas automatizadas con integración y adopción de estrategias para la generación de datos.
 
+
+## [README](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/README.md)
+
+Semana 7 - Proyecto de Pruebas Automatizadas en GHOST con Kraken y Cypress modificados para utilizar data pools apriori, automatizados y dinámicos
+
 ## Índice
 - [Estrategias de Generación de Datos](#estrategias-de-generación-de-datos)
   - [Pool de Datos A-Priori](#pool-de-datos-a-priori)
@@ -101,6 +106,8 @@ Kraken es un framework robusto diseñado para pruebas de comportamiento. Su inte
 - **Automatización de Pruebas Multi-Navegador**: Kraken fue esencial para validar la consistencia de la aplicación en diferentes navegadores, lo que nos permitió generar y utilizar datos en una variedad de entornos.
 
 - **Scripts de Pruebas Comportamentales**: Desarrollamos scripts detallados para simular interacciones del usuario, integrando datos que cubrían un amplio espectro de casos de uso.
+
+- [Código Escenarios Kraken](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken/features)
 
 - [ Video Contexto General Kraken](https://uniandes-my.sharepoint.com/personal/p_buitragom_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fp%5Fbuitragom%5Funiandes%5Fedu%5Fco%2FDocuments%2FPruebasAutomatizadas%20%2D%20TrabajoEnGrupo%2FEntrega7%2FContextoGeneral%2Emov&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview)
 
