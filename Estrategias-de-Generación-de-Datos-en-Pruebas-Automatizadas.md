@@ -96,7 +96,7 @@ Datos generados completamente al azar, sin seguir patrones preestablecidos.
 ### Integración
 Al detallar cómo se integraron las herramientas Kraken, Cypress y Puppeteer en el proceso de implementación de pruebas automatizadas, es importante considerar sus características únicas y cómo se adaptaron a nuestras necesidades específicas de generación de datos. 
 
-- [Lista de Escenarios de Pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/p_buitragom_uniandes_edu_co/ETOxuBgdZuVJq8v1D5EW0gQBbxNuO-iJKiDRC1LRxTCJ3g?e=uMdnh7)
+### - [Lista de Escenarios de Pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/p_buitragom_uniandes_edu_co/ETOxuBgdZuVJq8v1D5EW0gQBbxNuO-iJKiDRC1LRxTCJ3g?e=uMdnh7)
 
 #### Kraken
 
@@ -123,6 +123,10 @@ Cypress se destaca por su eficacia en pruebas end-to-end. Su uso en nuestra estr
 - **Interfaz de Usuario y Flujos de Trabajo**: Cypress fue crucial para probar la interfaz de usuario y los flujos de trabajo, asegurando que la aplicación funcionara como se esperaba con diferentes conjuntos de datos.
 
 - **Rápida Retroalimentación y Depuración**: La interfaz intuitiva de Cypress y su capacidad de proporcionar retroalimentación instantánea fueron fundamentales para iteraciones rápidas y eficientes en el proceso de pruebas.
+
+- [Código Escenarios Cypress]()
+
+- [Video Pruebas Cypress]()
 
 #### Puppeteer
 
