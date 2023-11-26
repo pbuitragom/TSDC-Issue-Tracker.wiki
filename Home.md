@@ -123,9 +123,12 @@ Se utilizan dos versiones de ghots Ghost v5.72.2  y Ghost 4.44
 
 Durante la semana nuestro equipo se centró en la implementación de pruebas automatizadas con integración y adopción de estrategias para la generación de datos.
 
+
+## Actividades Realizadas
+
 ### [README Semana 7](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/README.md)
 
-### [Estrategias de Datos](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Estrategias-de-Generaci%C3%B3n-de-Datos-en-Pruebas-Automatizadas)
+### [Wiki Estrategias de Datos y Análisis](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Estrategias-de-Generaci%C3%B3n-de-Datos-en-Pruebas-Automatizadas)
 
 ### - [Listado Escenarios](https://uniandes-my.sharepoint.com/:x:/g/personal/p_buitragom_uniandes_edu_co/ETOxuBgdZuVJq8v1D5EW0gQBbxNuO-iJKiDRC1LRxTCJ3g?e=uMdnh7)
 
@@ -135,7 +138,7 @@ Durante la semana nuestro equipo se centró en la implementación de pruebas aut
 - [Código Escenarios Cypress](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress)
 - [Código Escenarios Puppeteer](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/puppeteer)
 
-### - [Videos](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Estrategias-de-Generaci%C3%B3n-de-Datos-en-Pruebas-Automatizadas)
+### - [Videos Explicativos](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Estrategias-de-Generaci%C3%B3n-de-Datos-en-Pruebas-Automatizadas)
 
 #### Kraken
 
