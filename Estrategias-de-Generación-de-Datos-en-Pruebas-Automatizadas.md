@@ -116,7 +116,7 @@ Cypress se destaca por su eficacia en pruebas end-to-end. Su uso en nuestra estr
 
 - **Rápida Retroalimentación y Depuración**: La interfaz intuitiva de Cypress y su capacidad de proporcionar retroalimentación instantánea fueron fundamentales para iteraciones rápidas y eficientes en el proceso de pruebas.
 
-### Puppeteer
+#### Puppeteer
 
 Puppeteer, con su capacidad para controlar navegadores headless, desempeñó un papel importante en:
 
