@@ -132,6 +132,7 @@ Durante la semana nuestro equipo se centró en la implementación de pruebas aut
 
 ### - [Listado Escenarios](https://uniandes-my.sharepoint.com/:x:/g/personal/p_buitragom_uniandes_edu_co/ETOxuBgdZuVJq8v1D5EW0gQBbxNuO-iJKiDRC1LRxTCJ3g?e=uMdnh7)
 
+
 ### - [Codigo Escenarios](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main)
 
 - [Código Escenarios Kraken](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken/features)
@@ -148,7 +149,7 @@ Durante la semana nuestro equipo se centró en la implementación de pruebas aut
 
 #### Cypress
 
-- [Cypress](#)
+- [Cypress](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/ERr2-hautqJOhUExJDqlSmABBT-tihLqs-kmX6uN7b5xsg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=gvrtvh)
 
 
 #### Puppeteer
