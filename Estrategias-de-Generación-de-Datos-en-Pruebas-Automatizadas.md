@@ -126,7 +126,7 @@ Cypress se destaca por su eficacia en pruebas end-to-end. Su uso en nuestra estr
 
 - **Rápida Retroalimentación y Depuración**: La interfaz intuitiva de Cypress y su capacidad de proporcionar retroalimentación instantánea fueron fundamentales para iteraciones rápidas y eficientes en el proceso de pruebas.
 
-- [Código Escenarios Cypress]()
+- [Código Escenarios Cypress](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress/cypress/e2e)
 
 - [Videos Pruebas Cypress](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/ERr2-hautqJOhUExJDqlSmABBT-tihLqs-kmX6uN7b5xsg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=gvrtvh)
 
