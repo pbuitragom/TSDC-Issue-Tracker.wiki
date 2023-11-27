@@ -169,8 +169,7 @@ En esta sección, proporcionamos una colección de videos tutoriales y demostrac
 
 ### Cypress
 
-- [Cypress](#)
-- [Video Pruebas Cypress](https://uniandes-my.sharepoint.com/:x:/g/personal/p_buitragom_uniandes_edu_co/EUGOMwSgWBJKo7FrqyKNG1YBFoPYg2D5_83MFsG3FxyByw?e=iledsK)
+- [Videos Pruebas Cypress](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/ERr2-hautqJOhUExJDqlSmABBT-tihLqs-kmX6uN7b5xsg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=gvrtvh)
 
 
 ### Puppeteer
