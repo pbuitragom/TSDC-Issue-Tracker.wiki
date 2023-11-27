@@ -97,8 +97,9 @@ Datos generados completamente al azar, sin seguir patrones preestablecidos.
 Al detallar cómo se integraron las herramientas Kraken, Cypress y Puppeteer en el proceso de implementación de pruebas automatizadas, es importante considerar sus características únicas y cómo se adaptaron a nuestras necesidades específicas de generación de datos. 
 
 ### - [Lista de Escenarios de Pruebas General](https://uniandes-my.sharepoint.com/:x:/g/personal/p_buitragom_uniandes_edu_co/ETOxuBgdZuVJq8v1D5EW0gQBbxNuO-iJKiDRC1LRxTCJ3g?e=uMdnh7)
-
-
+- [Código Escenarios Kraken](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken/features)
+- [Código Escenarios Cypress](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress/cypress/e2e)
+- [Código Escenarios Puppeteer](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/puppeteer/tests)
 
 #### Kraken
 
