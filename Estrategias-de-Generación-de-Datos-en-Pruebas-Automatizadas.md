@@ -126,7 +126,7 @@ Cypress se destaca por su eficacia en pruebas end-to-end. Su uso en nuestra estr
 
 - [Código Escenarios Cypress]()
 
-- [Video Pruebas Cypress]()
+- [Video Pruebas Cypress](https://uniandes-my.sharepoint.com/:x:/g/personal/p_buitragom_uniandes_edu_co/EUGOMwSgWBJKo7FrqyKNG1YBFoPYg2D5_83MFsG3FxyByw?e=iledsK)
 
 #### Puppeteer
 
@@ -170,7 +170,7 @@ En esta sección, proporcionamos una colección de videos tutoriales y demostrac
 ### Cypress
 
 - [Cypress](#)
-- [Pruebas con Cypress](#)
+- [Video Pruebas Cypress](https://uniandes-my.sharepoint.com/:x:/g/personal/p_buitragom_uniandes_edu_co/EUGOMwSgWBJKo7FrqyKNG1YBFoPYg2D5_83MFsG3FxyByw?e=iledsK)
 
 
 ### Puppeteer
