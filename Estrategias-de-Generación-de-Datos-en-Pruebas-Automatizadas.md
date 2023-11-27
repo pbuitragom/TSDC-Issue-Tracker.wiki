@@ -98,7 +98,7 @@ Al detallar cómo se integraron las herramientas Kraken, Cypress y Puppeteer en 
 
 ### - [Lista de Escenarios de Pruebas General](https://uniandes-my.sharepoint.com/:x:/g/personal/p_buitragom_uniandes_edu_co/ETOxuBgdZuVJq8v1D5EW0gQBbxNuO-iJKiDRC1LRxTCJ3g?e=uMdnh7)
 
-#### - [Listado Cypress](https://uniandes-my.sharepoint.com/:x:/g/personal/p_buitragom_uniandes_edu_co/EUGOMwSgWBJKo7FrqyKNG1YBFoPYg2D5_83MFsG3FxyByw?e=iledsK)
+
 
 #### Kraken
 
@@ -128,7 +128,11 @@ Cypress se destaca por su eficacia en pruebas end-to-end. Su uso en nuestra estr
 
 - [Código Escenarios Cypress]()
 
-- [Video Pruebas Cypress](https://uniandes-my.sharepoint.com/:x:/g/personal/p_buitragom_uniandes_edu_co/EUGOMwSgWBJKo7FrqyKNG1YBFoPYg2D5_83MFsG3FxyByw?e=iledsK)
+- [Videos Pruebas Cypress](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/ERr2-hautqJOhUExJDqlSmABBT-tihLqs-kmX6uN7b5xsg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=gvrtvh)
+
+- [Listado Cypress](https://uniandes-my.sharepoint.com/:x:/g/personal/p_buitragom_uniandes_edu_co/EUGOMwSgWBJKo7FrqyKNG1YBFoPYg2D5_83MFsG3FxyByw?e=iledsK)
+
+
 
 #### Puppeteer
 
