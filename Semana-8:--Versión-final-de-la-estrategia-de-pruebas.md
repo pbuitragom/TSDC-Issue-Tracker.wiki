@@ -25,8 +25,10 @@ Se detalla a continuación la versión final de la estrategia de pruebas para la
 - **Dedicación:** 8 horas por persona semanalmente.
 
 ## Estrategia de Pruebas
-### Inventario de pruebas manuales
-- **Pruebas Manuales:** Verificación detallada de funciones clave.
+* **[Formato de Estrategia de Pruebas Semana 8](https://uniandes-my.sharepoint.com/:w:/g/personal/p_buitragom_uniandes_edu_co/Ee-GwGkwJ8RMorTjUG6YVX4B1TViyRUyv_vqIQ4s9eUYMQ?e=sDOfDE)**
+
+### Inventario de pruebas
+- **Pruebas Manuales:** [Formato y Listado de Pruebas Manuales Exploratorias](https://uniandes-my.sharepoint.com/:x:/g/personal/p_buitragom_uniandes_edu_co/EfMo46jRuJ5Nia_vjy51tP8BPp12oKDoDPtXeN7DtmcJsg?e=ROrwgC)
 - **Pruebas de Reconocimiento:** Evaluación inicial para identificar áreas críticas.
 - **Pruebas E2E:** Validación del flujo completo de la aplicación.
 - **Pruebas VRT:** Verificación de la consistencia visual.
