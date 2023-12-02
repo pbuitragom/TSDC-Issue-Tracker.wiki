@@ -22,7 +22,7 @@ Se detalla a continuación la versión final de la estrategia de pruebas para la
 - **Testers Senior:** Irina Sinning, Juan Ortiz, Juan Ardila, y Pedro Buitrago.
 - **Duración:** 8 semanas.
 - **Dedicación:** 8 horas por persona semanalmente.
-- **[Formato Semana 8](https://uniandes-my.sharepoint.com/:w:/g/personal/p_buitragom_uniandes_edu_co/Ee-GwGkwJ8RMorTjUG6YVX4B1TViyRUyv_vqIQ4s9eUYMQ?e=sDOfDE)
+
 
 ## Estrategia de Pruebas
 * **[Formato de Estrategia de Pruebas Semana 8](https://uniandes-my.sharepoint.com/:w:/g/personal/p_buitragom_uniandes_edu_co/Ee-GwGkwJ8RMorTjUG6YVX4B1TViyRUyv_vqIQ4s9eUYMQ?e=sDOfDE)**
