@@ -178,7 +178,7 @@ Se utilizan dos version de ghots Ghost v5.72.2  y herramientas de Kraken y Cypre
 ## Actividades Realizadas
 
 1. **Plantilla de estrategias de Pruebas y Presupuesto**
-#### Estrategia de Pruebas
+*  Estrategia de Pruebas
 * **[Formato Word Completo de Estrategia de Pruebas Semana 8](https://uniandes-my.sharepoint.com/:w:/g/personal/p_buitragom_uniandes_edu_co/Ee-GwGkwJ8RMorTjUG6YVX4B1TViyRUyv_vqIQ4s9eUYMQ?e=sDOfDE)**
 * **[Pagina en la Wiki de Estrategia de Pruebas Semana 8](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Estrategia-de-Pruebas-para-Aplicaci%C3%B3n-GHOST)**
 
@@ -219,7 +219,7 @@ Se utilizan dos version de ghots Ghost v5.72.2  y herramientas de Kraken y Cypre
 * -  [Pruebas Semana 1 Video Cypress](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/EffCM5QgQvNPrGt8Owt_CQMB0XjdDsX1M7LrGXS6iLuSig?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=rVHUj9)
 * -  [Pruebas Semana 1 Video-2 Cypress](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/EcsFhmyyIytEp1ZTEjvM6wgBEottO9acDNEHLEYO5AFlsg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=rtSQk4)
 
-## Registro de Incidencias
+6. **Registro de Incidencias**
 
-- [Issues del Proyecto](https://github.com/pbuitragom/TSDC-Issue-Tracker/issues)
+* - [Issues del Proyecto](https://github.com/pbuitragom/TSDC-Issue-Tracker/issues)
 
