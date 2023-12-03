@@ -21,7 +21,7 @@ Se detalla a continuación la versión final de la estrategia de pruebas para la
 ## Equipo y Presupuesto
 - **Testers Senior:** Irina Sinning, Juan Ortiz, Juan Ardila, y Pedro Buitrago.
 - **Duración:** 8 semanas.
-- **Dedicación:** 8 horas por persona semanalmente.
+- **Dedicación:** 8 horas por persona semanalmente. [Consulte aqui](https://uniandes-my.sharepoint.com/:w:/g/personal/p_buitragom_uniandes_edu_co/Ee-GwGkwJ8RMorTjUG6YVX4B1TViyRUyv_vqIQ4s9eUYMQ?e=sDOfDE
 
 
 ## Estrategia de Pruebas
