@@ -28,29 +28,55 @@ Se detalla a continuación la versión final de la estrategia de pruebas para la
 * **[Formato de Estrategia de Pruebas Semana 8](https://uniandes-my.sharepoint.com/:w:/g/personal/p_buitragom_uniandes_edu_co/Ee-GwGkwJ8RMorTjUG6YVX4B1TViyRUyv_vqIQ4s9eUYMQ?e=sDOfDE)**
 
 ### Inventario de pruebas
-- **Pruebas Manuales:** [Formato y Listado de Pruebas Manuales Exploratorias](https://uniandes-my.sharepoint.com/:x:/g/personal/p_buitragom_uniandes_edu_co/EfMo46jRuJ5Nia_vjy51tP8BPp12oKDoDPtXeN7DtmcJsg?e=ROrwgC)
-- **Pruebas de Reconocimiento:** Evaluación inicial para identificar áreas críticas.
+
+#### Semana 1
 - **Pruebas E2E:** Validación del flujo completo de la aplicación.
-- **Pruebas VRT:** Verificación de la consistencia visual.
-- **Pruebas de Escenarios de Validación de Datos:** Asegurar la precisión en la gestión de datos.
 
 ### Código de Soporte
 - Códigos y scripts desarrollados para automatizar y facilitar las pruebas.
 
-## Documentación en Repositorio
-### README
-- **Instrucciones de Ejecución de Pruebas:** Guía paso a paso para realizar las pruebas.
-- **Ejecución de la Estrategia de Pruebas:** Detalle de cómo implementar la estrategia propuesta.
-- **Lista de Escenarios:** Descripción de los escenarios de prueba específicos.
 
-## Análisis de Resultados
-- **Resultados Semana 1:** Evaluación inicial de la aplicación y las pruebas.
-- **Pros y Contras de Herramientas Usadas:** Análisis crítico de las herramientas de prueba.
-- **Limitaciones y Costos Adicionales:** Consideraciones sobre restricciones y gastos no previstos.
-- **Ventajas y Desventajas:** Evaluación del proceso de prueba a lo largo de las 8 semanas.
+#### Semanas 2 a Semana 8 
+- **Pruebas de Reconocimiento:** Evaluación inicial para identificar áreas críticas.
+- **Pruebas VRT:** Verificación de la consistencia visual.
+- **Pruebas de Escenarios de Validación de Datos:** Asegurar la precisión en la gestión de datos.
+- **Pruebas Manuales:** [Formato y Listado de Pruebas Manuales Exploratorias Presupuestadas Semana 8](https://uniandes-my.sharepoint.com/:x:/g/personal/p_buitragom_uniandes_edu_co/EfMo46jRuJ5Nia_vjy51tP8BPp12oKDoDPtXeN7DtmcJsg?e=ROrwgC)
+
+
+## Documentación en Repositorio
+### [README](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/README.md)
+- **Instrucciones de Ejecución de Pruebas:** Guía paso a paso para realizar las pruebas. 
+-[README Semana 8](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/README.md)
+
+- **Ejecución de la Estrategia de Pruebas:** 
+-[Estrategia de Pruebas](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/README.md)
+
+- **Lista de Escenarios:** Descripción de los escenarios de prueba específicos.
+- **Pruebas con Kraken** 
+* -  [Código Semana 1-Steps](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken/features/web/step_definitions)
+* -  [Código Semana 1-Pages](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken/features/web/pageobjects)
+
+- **Pruebas con Cypress** 
+* -  [Código Semana 1-1](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress/cypress/e2e/S8-cypress-1)
+* -  [Código Semana 1-2](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress/cypress/e2e/S8%20cypress%202)
+
+
+
+
+## [Análisis de Resultados](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/An%C3%A1lisis-de-Resultados-de-Semana-1-Pros-y-Contras-Pruebas-con-Kraken-y-Cypress)
+- [**Resultados Semana 1:**](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/An%C3%A1lisis-de-Resultados-de-Semana-1-Pros-y-Contras-Pruebas-con-Kraken-y-Cypress)
+- [**Pros y Contras de Herramientas Usadas:**](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/An%C3%A1lisis-de-Resultados-de-Semana-1-Pros-y-Contras-Pruebas-con-Kraken-y-Cypress)
+- [**Limitaciones y Costos Adicionales:** ](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/An%C3%A1lisis-de-Resultados-de-Semana-1-Pros-y-Contras-Pruebas-con-Kraken-y-Cypress)
+- [**Ventajas y Desventajas:** ](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/An%C3%A1lisis-de-Resultados-de-Semana-1-Pros-y-Contras-Pruebas-con-Kraken-y-Cypress)
 
 ## Video Soporte de Estrategias de Pruebas
-- Presentación detallada para el CTO, incluyendo estrategias, resultados y análisis.
+
+* [Videos de Semana 1 de Estrategias de Pruebas]()
+
+* [Videos de Códigos] ()
+* -  [Pruebas Semana 1 Video Kraken](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/EaKowp1KHHVLhbfOBqRJrHYBWD6qWm-Fbm78B3_ZXMrUHQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=m06ca1github)
+* -  [Pruebas Semana 1 Video Cypress](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/EffCM5QgQvNPrGt8Owt_CQMB0XjdDsX1M7LrGXS6iLuSig?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=rVHUj9)
+* -  [Pruebas Semana 1 Video-2]()
 
 ## Registro de Incidencias
-- Documentación de al menos 20 incidencias identificadas durante las pruebas.
+- [Registros de Issues](https://github.com/pbuitragom/TSDC-Issue-Tracker/issues)
