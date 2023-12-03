@@ -28,10 +28,9 @@ Se detalla a continuación la versión final de la estrategia de pruebas para la
 * **[Formato Word Completo de Estrategia de Pruebas Semana 8](https://uniandes-my.sharepoint.com/:w:/g/personal/p_buitragom_uniandes_edu_co/Ee-GwGkwJ8RMorTjUG6YVX4B1TViyRUyv_vqIQ4s9eUYMQ?e=sDOfDE)**
 * **[Pagina en la Wiki de Estrategia de Pruebas Semana 8](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Estrategia-de-Pruebas-para-Aplicaci%C3%B3n-GHOST)**
 
-### Inventario de pruebas
+### **Inventario de pruebas**
 
-#### Semana 1
-- **Pruebas E2E:** Validación del flujo completo de la aplicación.
+### Semana 1 **Pruebas E2E:** Validación del flujo completo de la aplicación.
 
 ### Código de Soporte
 - Códigos y scripts desarrollados para automatizar y facilitar las pruebas.
@@ -45,7 +44,7 @@ Se detalla a continuación la versión final de la estrategia de pruebas para la
 * -  [Código Semana 1-1](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress/cypress/e2e/S8-cypress-1)
 * -  [Código Semana 1-2](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress/cypress/e2e/S8%20cypress%202)
 
-#### Semanas 2 a Semana 8 
+##### Semanas 2 a Semana 8 Propuestas
 - **Pruebas de Reconocimiento:** Evaluación inicial para identificar áreas críticas.
 - **Pruebas VRT:** Verificación de la consistencia visual.
 - **Pruebas de Escenarios de Validación de Datos:** Asegurar la precisión en la gestión de datos.
