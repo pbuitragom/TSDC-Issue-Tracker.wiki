@@ -28,9 +28,7 @@ Se detalla a continuación la versión final de la estrategia de pruebas para la
 * **[Formato Word Completo de Estrategia de Pruebas Semana 8](https://uniandes-my.sharepoint.com/:w:/g/personal/p_buitragom_uniandes_edu_co/Ee-GwGkwJ8RMorTjUG6YVX4B1TViyRUyv_vqIQ4s9eUYMQ?e=sDOfDE)**
 * **[Pagina en la Wiki de Estrategia de Pruebas Semana 8](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Estrategia-de-Pruebas-para-Aplicaci%C3%B3n-GHOST)**
 
-### **Inventario de pruebas**
-
-### Semana 1 **Pruebas E2E:** Validación del flujo completo de la aplicación.
+### **Inventario de pruebas** Semana 1 **Pruebas E2E:** Validación del flujo completo de la aplicación.
 
 ### Código de Soporte
 
@@ -56,11 +54,11 @@ Se detalla a continuación la versión final de la estrategia de pruebas para la
 - **Instrucciones de Ejecución de Pruebas:** Guía paso a paso para realizar las pruebas. 
 - [README Semana 8](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/README.md)
 
-- **Ejecución de la Estrategia de Pruebas:** 
+### **Ejecución de la Estrategia de Pruebas:** 
 - [Estrategia de Pruebas](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Estrategia-de-Pruebas-para-Aplicaci%C3%B3n-GHOST)
 - [Formato Word Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/p_buitragom_uniandes_edu_co/Ee-GwGkwJ8RMorTjUG6YVX4B1TViyRUyv_vqIQ4s9eUYMQ?e=Ta71Vl)
 
-- **Escenarios:** 
+### **Escenarios:** 
 - **Pruebas con Kraken** 
 * -  [Código Semana 1-Steps](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken/features/web/step_definitions)
 * -  [Código Semana 1-Pages](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken/features/web/pageobjects)
@@ -75,7 +73,7 @@ Se detalla a continuación la versión final de la estrategia de pruebas para la
 - [**Limitaciones y Costos Adicionales:** ](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/An%C3%A1lisis-de-Resultados-de-Semana-1-Pros-y-Contras-Pruebas-con-Kraken-y-Cypress)
 - [**Ventajas y Desventajas:** ](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/An%C3%A1lisis-de-Resultados-de-Semana-1-Pros-y-Contras-Pruebas-con-Kraken-y-Cypress)
 
-### Video Soporte de Estrategias de Pruebas
+- ### Video Soporte de Estrategias de Pruebas
 
 * [Videos de Semana 1 de Estrategias de Pruebas]()
 
@@ -84,5 +82,5 @@ Se detalla a continuación la versión final de la estrategia de pruebas para la
 * -  [Pruebas Semana 1 Video Cypress](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/EffCM5QgQvNPrGt8Owt_CQMB0XjdDsX1M7LrGXS6iLuSig?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=rVHUj9)
 * -  [Pruebas Semana 1 Video-2 Cypress](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/EcsFhmyyIytEp1ZTEjvM6wgBEottO9acDNEHLEYO5AFlsg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=rtSQk4)
 
-### Registro de Incidencias
+- ### Registro de Incidencias
 - [Registros de Issues](https://github.com/pbuitragom/TSDC-Issue-Tracker/issues)
