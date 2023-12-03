@@ -112,6 +112,8 @@
 
 - [Análisis de Resultados de Semana 1 - Pros y Contras Pruebas con Kraken y Cypress](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/An%C3%A1lisis-de-Resultados-de-Semana-1-Pros-y-Contras-Pruebas-con-Kraken-y-Cypress)
 
+- [Videos de Semana 1 de Estrategias de Pruebas](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/EUR7iJFSlvRLub_Q0YDCOxsBmZH9RNtubIuWPr6F1nnKEg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=5vg4sn)
+
 ## Gestión de defectos
 
 - [Registro de Incidencias](https://github.com/pbuitragom/TSDC-Issue-Tracker/issues )
