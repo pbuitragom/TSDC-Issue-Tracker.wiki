@@ -53,7 +53,7 @@
 
 
 ---------
-# Análisis de Pros y Contras de Refactorización y Modularización de Pruebas con Kraken - Pruebas Semana 1 
+# Análisis de Pros y Contras de Refactorización y Modularización de Pruebas con Cypress - Pruebas Semana 1 
 
 ## Pros:
 
