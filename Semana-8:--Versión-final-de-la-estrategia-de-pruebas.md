@@ -25,7 +25,8 @@ Se detalla a continuación la versión final de la estrategia de pruebas para la
 
 
 ## Estrategia de Pruebas
-* **[Formato de Estrategia de Pruebas Semana 8](https://uniandes-my.sharepoint.com/:w:/g/personal/p_buitragom_uniandes_edu_co/Ee-GwGkwJ8RMorTjUG6YVX4B1TViyRUyv_vqIQ4s9eUYMQ?e=sDOfDE)**
+* **[Formato Word Completo de Estrategia de Pruebas Semana 8](https://uniandes-my.sharepoint.com/:w:/g/personal/p_buitragom_uniandes_edu_co/Ee-GwGkwJ8RMorTjUG6YVX4B1TViyRUyv_vqIQ4s9eUYMQ?e=sDOfDE)**
+* **[Pagina en la Wiki de Estrategia de Pruebas Semana 8](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Estrategia-de-Pruebas-para-Aplicaci%C3%B3n-GHOST)**
 
 ### Inventario de pruebas
 
@@ -34,7 +35,15 @@ Se detalla a continuación la versión final de la estrategia de pruebas para la
 
 ### Código de Soporte
 - Códigos y scripts desarrollados para automatizar y facilitar las pruebas.
+- **Pruebas con Kraken** 
+* -  [Código Semana 1-Kraken](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken)
+* -  [Código Semana 1-Steps](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken)
+* -  [Código Semana 1-Pages](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken/features/web/pageobjects)
 
+- **Pruebas con Cypress** 
+* -  [Código Semana 1-Cypress](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress/cypress/e2e)
+* -  [Código Semana 1-1](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress/cypress/e2e/S8-cypress-1)
+* -  [Código Semana 1-2](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress/cypress/e2e/S8%20cypress%202)
 
 #### Semanas 2 a Semana 8 
 - **Pruebas de Reconocimiento:** Evaluación inicial para identificar áreas críticas.
@@ -49,9 +58,10 @@ Se detalla a continuación la versión final de la estrategia de pruebas para la
 -[README Semana 8](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/README.md)
 
 - **Ejecución de la Estrategia de Pruebas:** 
--[Estrategia de Pruebas](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/README.md)
+- [Estrategia de Pruebas](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Estrategia-de-Pruebas-para-Aplicaci%C3%B3n-GHOST)
+- [Formato Word Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/p_buitragom_uniandes_edu_co/Ee-GwGkwJ8RMorTjUG6YVX4B1TViyRUyv_vqIQ4s9eUYMQ?e=Ta71Vl)
 
-- **Lista de Escenarios:** Descripción de los escenarios de prueba específicos.
+- **Lista de Escenarios:** 
 - **Pruebas con Kraken** 
 * -  [Código Semana 1-Steps](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken/features/web/step_definitions)
 * -  [Código Semana 1-Pages](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken/features/web/pageobjects)
