@@ -1,35 +1,30 @@
 # Análisis de Resultados de Semana 1 Pros y Contras Pruebas con Kraken y Cypress
 
-# Índice
+## Índice
 
-- [Resultados de Refactorización y Modularización de Pruebas con Kraken y Cypress - Pruebas Semana 1](#resultados-de-refactorizaci%C3%B3n-y-modularizaci%C3%B3n-de-pruebas-con-kraken-y-cypress---pruebas-semana-1)
+- [Resultados de Refactorización y Modularización de Pruebas con Kraken y Cypress - Pruebas Semana 1](#resultados-de-refactorización-y-modularización-de-pruebas-con-kraken-y-cypress---pruebas-semana-1)
   - [Pruebas con Kraken](#pruebas-con-kraken)
   - [Pruebas con Cypress](#pruebas-con-cypress)
-
-- [Análisis de Pros y Contras de Refactorización y Modularización de Pruebas con Kraken - Pruebas Semana 1](#an%C3%A1lisis-de-pros-y-contras-de-refactorizaci%C3%B3n-y-modularizaci%C3%B3n-de-pruebas-con-kraken---pruebas-semana-1)
-    - [Pros](#pros)
-    - [Contras](#contras)
-
-- [Análisis de Pros y Contras de Refactorización y Modularización de Pruebas con Kraken - Pruebas Semana 1](#an%C3%A1lisis-de-pros-y-contras-de-refactorizaci%C3%B3n-y-modularizaci%C3%B3n-de-pruebas-con-kraken---pruebas-semana-1-1)
-    - [Pros](#pros-1)
-    - [Contras](#contras-1)
-
-- [Ventajas y Desventajas de la Refactorización de Pruebas en la semana 1 con Kraken y Cypress](#ventajas-y-desventajas-de-la-refactorizaci%C3%B3n-de-pruebas-en-la-semana-1-con-kraken-y-cypress)
-    - [Ventajas](#ventajas)
-    - [Desventajas](#desventajas)
-
+- [Análisis de Pros y Contras de Refactorización y Modularización de Pruebas con Kraken - Pruebas Semana 1](#análisis-de-pros-y-contras-de-refactorización-y-modularización-de-pruebas-con-kraken---pruebas-semana-1)
+  - [Pros](#pros)
+  - [Contras](#contras)
+- [Análisis de Pros y Contras de Refactorización y Modularización de Pruebas con Cypress - Pruebas Semana 1](#análisis-de-pros-y-contras-de-refactorización-y-modularización-de-pruebas-con-cypress---pruebas-semana-1)
+  - [Pros](#pros-1)
+  - [Contras](#contras-1)
+- [Ventajas y Desventajas de la Refactorización de Pruebas en la semana 1 con Kraken y Cypress](#ventajas-y-desventajas-de-la-refactorización-de-pruebas-en-la-semana-1-con-kraken-y-cypress)
+  - [Ventajas](#ventajas)
+  - [Desventajas](#desventajas)
 - [Limitaciones y Costos Adicionales](#limitaciones-y-costos-adicionales)
 
+---
+## Resultados de Refactorización y Modularización de Pruebas con Kraken y Cypress - Pruebas Semana 1
 
-------
-## Resultados de Refactorización y Modularización de Pruebas con Kraken y Cypress Pruebas Semana 1 
-
-- **Pruebas con Kraken** 
+### Pruebas con Kraken
 * -  [Código Semana 1-Steps](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken/features/web/step_definitions)
 * -  [Código Semana 1-Pages](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken/features/web/pageobjects)
 * -  [Pruebas Semana 1 Video](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/EaKowp1KHHVLhbfOBqRJrHYBWD6qWm-Fbm78B3_ZXMrUHQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=m06ca1github)
 
-- **Pruebas con Cypress** 
+### Pruebas con Cypress
 * -  [Código Semana 1-1](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress/cypress/e2e/S8-cypress-1)
 * -  [Código Semana 1-2](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress/cypress/e2e/S8%20cypress%202)
 * -  [Pruebas Semana 1 Video](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/EffCM5QgQvNPrGt8Owt_CQMB0XjdDsX1M7LrGXS6iLuSig?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=rVHUj9)
