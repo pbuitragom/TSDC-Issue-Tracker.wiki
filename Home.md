@@ -188,30 +188,31 @@ Se utilizan dos version de ghots Ghost v5.72.2  y herramientas de Kraken y Cypre
 - **Instrucciones de Ejecución de Pruebas:** 
 - [README Semana 8](https://github.com/pbuitragom/TSDC-Issue-Tracker/blob/main/README.md)
 
-- Semana 1 **Pruebas E2E:** Validación del flujo completo de la aplicación.
 
-**Código de Soporte**
+
+3. - **Código de Soporte**
+
+- Semana 1 **Pruebas E2E:** Validación del flujo completo de la aplicación.
 
 - **Pruebas con Kraken** 
 * -  [Código Semana 1-Kraken](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken)
 * -  [Código Semana 1-Steps](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken)
 * -  [Código Semana 1-Pages](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken/features/web/pageobjects)
 
-- **Pruebas con Cypress** 
+-  **Pruebas con Cypress** 
 * -  [Código Semana 1-Cypress](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress/cypress/e2e)
 * -  [Código Semana 1-1](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress/cypress/e2e/S8-cypress-1)
 * -  [Código Semana 1-2](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/cypress/cypress/e2e/S8%20cypress%202)
 
 
-4. **Análisis de Resultados de Semana 1 Pros y Contras Pruebas con Kraken y Cypress**
+4. **Análisis de Resultados de Semana 1 Pros y Contras Pruebas con Kraken y Cypress** [Ver](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/An%C3%A1lisis-de-Resultados-de-Semana-1-Pros-y-Contras-Pruebas-con-Kraken-y-Cypress)
 * [Análisis de Resultados](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/An%C3%A1lisis-de-Resultados-de-Semana-1-Pros-y-Contras-Pruebas-con-Kraken-y-Cypress)
 
 
 
 5. **Videos Explicativos**
 *  **Videos de Soporte Estrategia de Pruebas**
-
-* []()
+*  [Videos de Soporte Estrategia de Pruebas]()
 
 *  **Videos de Códigos**
 * -  [Pruebas Semana 1 Video Kraken](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/EaKowp1KHHVLhbfOBqRJrHYBWD6qWm-Fbm78B3_ZXMrUHQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=m06ca1github)
