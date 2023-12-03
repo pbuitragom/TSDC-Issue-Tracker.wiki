@@ -1,6 +1,6 @@
-# Semana 8:  Versión final de la estrategia de pruebas
+# Semana 8: Proyecto de Pruebas Automatizadas en GHOST con Kraken y Cypress - Refactorización utilizando el patrón PageObject y Versión final de la estrategia de pruebas
 
-Se detalla a continuación la versión final de la estrategia de pruebas para la aplicación Ghost en la semana 8. El objetivo es proporcionar un compendio completo de las actividades, estrategias, documentación, y análisis realizados por el equipo de pruebas.
+Se detalla a continuación la versión final de la estrategia de pruebas para la aplicación Ghost en la semana 8. El objetivo es proporcionar un compendio completo de las actividades, estrategias, documentación, y análisis realizados por el equipo de pruebas durante la semana 1 de la estrategia propuesta.
 
 
 ## Índice
