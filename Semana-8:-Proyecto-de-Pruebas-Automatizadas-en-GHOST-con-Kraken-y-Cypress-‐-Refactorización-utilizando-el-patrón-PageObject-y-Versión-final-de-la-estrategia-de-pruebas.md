@@ -33,7 +33,7 @@ Se detalla a continuación la versión final de la estrategia de pruebas para la
 ### Semana 1 **Pruebas E2E:** Validación del flujo completo de la aplicación.
 
 ### Código de Soporte
-- Códigos y scripts desarrollados para automatizar y facilitar las pruebas.
+
 - **Pruebas con Kraken** 
 * -  [Código Semana 1-Kraken](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken)
 * -  [Código Semana 1-Steps](https://github.com/pbuitragom/TSDC-Issue-Tracker/tree/main/kraken)
