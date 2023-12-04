@@ -223,3 +223,7 @@ Se utilizan dos version de ghots Ghost v5.72.2  y herramientas de Kraken y Cypre
 
 * [Issues del Proyecto](https://github.com/pbuitragom/TSDC-Issue-Tracker/issues)
 
+7. **Retroespectiva
+
+* [Retrospectiva](https://github.com/pbuitragom/TSDC-Issue-Tracker/wiki/Retrospectiva-Semana-8)
+
